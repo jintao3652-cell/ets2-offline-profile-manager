@@ -1,0 +1,10 @@
+﻿.venv/
+__pycache__/
+.ruff_cache/
+*.pyc
+
+# local runtime data
+app_config.json
+
+# IDE
+.vscode/*.log
